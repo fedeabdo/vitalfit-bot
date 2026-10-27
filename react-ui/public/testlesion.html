@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Qué tan probable es que te lesiones entrenando? | FitConFernando</title>
+<meta name="description" content="Test de 12 preguntas basado en metaanálisis y revisiones científicas. Descubrí tu riesgo de lesión del 1 al 10 y tus puntos débiles.">
+<meta property="og:title" content="¿Qué tan probable es que te lesiones entrenando?">
+<meta property="og:description" content="12 preguntas, menos de un minuto. Tu riesgo del 1 al 10 y tus puntos débiles.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%8B%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: light;
+  --yellow:#F2AF00;
+  --steel:#8996A0;
+  --bg:#F4F5F6;
+  --surface:#FFFFFF;
+  --ink:#1F2326;
+  --ink-soft:#4E565C;
+  --line:#D9DDE0;
+  --track:#E3E6E9;
+  --on-yellow:#1F2326;
+  --accent-text:#A67700;
+  --logo-g:#8996A0;
+  --logo-y:#F2AF00;
+  --focus:#1F2326;
+  --font-display:"Barlow Condensed","Arial Narrow",sans-serif-condensed,Arial,sans-serif;
+  --font-body:Verdana,Geneva,Tahoma,sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --bg:#1B1D1F;
+    --surface:#24272A;
+    --ink:#F1F2F3;
+    --ink-soft:#B4BCC2;
+    --line:#3A3F44;
+    --track:#353A3F;
+    --logo-g:#FFFFFF;
+    --logo-y:#FFFFFF;
+    --focus:#F2AF00;
+    --accent-text:#F2AF00;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --bg:#1B1D1F; --surface:#24272A; --ink:#F1F2F3; --ink-soft:#B4BCC2;
+  --line:#3A3F44; --track:#353A3F; --logo-g:#FFFFFF; --logo-y:#FFFFFF; --focus:#F2AF00; --accent-text:#F2AF00;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  margin:0;min-height:100%;
+  background:var(--bg);color:var(--ink);
+  font-family:var(--font-body);font-size:15px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:560px;margin:0 auto;padding:20px 22px 40px;min-height:calc(100vh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));min-height:calc(100svh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 0 18px}
+.handle{font-family:var(--font-display);font-weight:700;font-size:22px;letter-spacing:.2px;color:var(--ink);text-decoration:none}
+.handle span{color:var(--steel);font-weight:600}
+.back{appearance:none;border:0;background:none;color:var(--ink-soft);font:inherit;font-size:14px;padding:8px 0;cursor:pointer}
+.back[hidden]{display:none}
+.screen{flex:1;display:flex;flex-direction:column}
+.screen[hidden]{display:none}
+h1,h2{font-family:var(--font-display);font-weight:700;line-height:1.02;margin:0;letter-spacing:-.2px}
+h1{font-size:clamp(46px,13vw,64px);margin-top:18px}
+h2{font-size:clamp(30px,8.4vw,38px)}
+.lead{font-size:16px;color:var(--ink-soft);margin:18px 0 0;max-width:38ch}
+.btn{
+  appearance:none;border:0;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:56px;padding:0 28px;margin-top:28px;
+  background:var(--yellow);color:var(--on-yellow);
+  font-family:var(--font-display);font-weight:700;font-size:22px;letter-spacing:.3px;
+  text-decoration:none;
+  clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);
+  width:100%;
+}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible,.opt:focus-visible,.back:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.fine strong{color:var(--ink);font-weight:700}
+.fine{font-size:12px;color:var(--ink-soft);line-height:1.55;margin-top:auto;padding-top:32px}
+
+/* Barras inclinadas: el elemento gráfico de la marca */
+.bars{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}
+.bar{height:100%;background:var(--track);transform:skewX(-24deg);transform-origin:bottom}
+.bar.on{background:var(--yellow)}
+.intro-bars{height:64px;margin-top:6px;padding-right:30px}
+.intro-bars .bar:nth-child(-n+3){background:var(--steel)}
+.intro-bars .bar:nth-child(n+4):nth-child(-n+6){background:var(--yellow);opacity:.55}
+.intro-bars .bar:nth-child(n+7){background:var(--yellow)}
+
+/* Preguntas */
+.progress{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;height:6px;margin:4px 0 10px;padding-right:3px}
+.progress i{background:var(--track);transform:skewX(-24deg)}
+.progress i.done{background:var(--yellow)}
+.count{font-size:13px;color:var(--ink-soft);margin:0 0 14px}
+.q-title{min-height:3.2em}
+.opts{display:flex;flex-direction:column;gap:10px;margin-top:24px}
+.opt{
+  appearance:none;cursor:pointer;text-align:left;
+  display:flex;align-items:center;gap:14px;
+  width:100%;min-height:58px;padding:14px 16px;
+  background:var(--surface);color:var(--ink);
+  border:1px solid var(--line);border-radius:4px;
+  font:inherit;font-size:15px;line-height:1.4;
+}
+.opt::before{content:"";flex:0 0 10px;height:22px;background:var(--track);transform:skewX(-24deg)}
+.opt.sel{border-color:var(--yellow)}
+.opt.sel::before{background:var(--yellow)}
+@media (hover:hover){.opt:hover{border-color:var(--steel)}}
+
+/* Resultado */
+.score-wrap{display:grid;grid-template-columns:auto 1fr;align-items:end;gap:18px;margin-top:10px}
+.score{font-family:var(--font-display);font-weight:700;font-size:132px;line-height:.8;letter-spacing:-3px}
+.score small{font-size:34px;color:var(--steel);letter-spacing:0;font-weight:600}
+.level{font-family:var(--font-display);font-weight:700;font-size:30px;line-height:1;margin:0 0 6px}
+.res-bars{height:46px;margin-top:22px;padding-right:22px}
+.level-text{font-size:16px;margin:20px 0 0}
+.section{margin-top:38px}
+.section h3{font-family:var(--font-display);font-weight:700;font-size:26px;margin:0 0 14px;line-height:1.1}
+.weak{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:18px}
+.weak li{padding-left:22px;position:relative}
+.weak li::before{content:"";position:absolute;left:3px;top:4px;width:8px;height:20px;background:var(--yellow);transform:skewX(-24deg)}
+.weak strong{display:block;font-family:var(--font-display);font-size:21px;font-weight:700;line-height:1.15;margin-bottom:4px}
+.weak p{margin:0;color:var(--ink-soft);font-size:14px}
+.proj{margin-top:26px;padding:16px 18px 18px;background:var(--surface);border-left:4px solid var(--yellow)}
+.proj p{margin:0;font-size:15px;line-height:1.6}
+.proj strong{font-weight:700;color:var(--ink)}
+.proj .to{color:var(--accent-text)}
+.proj-bars{height:22px;margin-top:14px;padding-right:10px}
+.bar.cut{background:var(--steel)}
+.history{margin-top:30px;padding:16px 18px;background:var(--surface);border-left:4px solid var(--steel);font-size:14px;color:var(--ink-soft)}
+.history strong{color:var(--ink);font-weight:700}
+.cta{margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+.cta p{margin:0;font-size:16px}
+.cta .kw{font-family:var(--font-display);font-weight:700;font-size:22px;background:var(--yellow);color:var(--on-yellow);padding:0 6px}
+details{margin-top:30px;font-size:13px;color:var(--ink-soft)}
+summary{cursor:pointer;color:var(--ink);font-size:14px}
+details ul{padding-left:18px;margin:12px 0 0}
+details li{margin-bottom:6px}
+details strong{color:var(--ink);font-weight:700}
+.made{display:flex;align-items:center;gap:10px;margin-top:34px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--ink-soft)}
+.vf-logo{height:14px;width:auto;flex:0 0 auto}
+.vf-logo .g{fill:var(--logo-g)}
+.vf-logo .y{fill:var(--logo-y)}
+.made .vf-logo{opacity:.85}
+
+@media (prefers-reduced-motion: no-preference){
+  .screen.enter{animation:in .28s ease-out}
+  @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .res-bars .bar.on{animation:fill .35s ease-out both}
+  @keyframes fill{from{transform:skewX(-24deg) scaleY(0)}to{transform:skewX(-24deg) scaleY(1)}}
+}
+</style>
+</head>
+<body>
+<!-- Formulario estático para que Netlify detecte los campos. No se muestra. -->
+<form name="test-lesiones" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="text" name="puntaje"><input type="text" name="nivel">
+  <input type="text" name="puntos"><input type="text" name="puntos_debiles"><input type="text" name="respuestas">
+  <input type="text" name="bot-field">
+</form>
+
+<div class="wrap">
+  <header class="brand">
+    <a class="handle" href="https://www.instagram.com/FitConFernando/" target="_blank" rel="noopener"><span>@</span>FitConFernando</a>
+    <button class="back" id="back" type="button" hidden>Anterior</button>
+  </header>
+
+  <!-- Inicio -->
+  <section class="screen" id="s-intro">
+    <div class="bars intro-bars" aria-hidden="true">
+      <i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i>
+      <i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i>
+    </div>
+    <h1>¿Qué tan probable es que te lesiones entrenando?</h1>
+    <p class="lead">Respondé 12 preguntas en menos de un minuto (lo que tardás en ver 3 reels) y obtené un resultado basado en evidencia científica.</p>
+    <button class="btn" id="start" type="button">Hacer el test</button>
+    <p class="fine">Este test es orientativo. Se basa en factores de riesgo estudiados por la ciencia, pero <strong>NO PREDICE</strong> tu caso exacto <strong>NI REEMPLAZA</strong> una evaluación profesional. Si tenés dolor o una lesión, consultá con un profesional de la salud.</p>
+  </section>
+
+  <!-- Preguntas -->
+  <section class="screen" id="s-q" hidden>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <p class="count" id="count"></p>
+    <h2 class="q-title" id="q-title"></h2>
+    <div class="opts" id="opts" role="group" aria-labelledby="q-title"></div>
+  </section>
+
+
+  <!-- Resultado -->
+  <section class="screen" id="s-res" hidden>
+    <p class="count">Tu riesgo de lesión</p>
+    <div class="score-wrap">
+      <div class="score" id="score">5<small>/10</small></div>
+      <p class="level" id="level"></p>
+    </div>
+    <div class="bars res-bars" id="res-bars" aria-hidden="true"></div>
+    <p class="level-text" id="level-text"></p>
+
+    <div class="section" id="weak-wrap">
+      <h3>Tus puntos débiles</h3>
+      <ul class="weak" id="weak"></ul>
+      <div class="proj" id="proj">
+        <p id="proj-text"></p>
+        <div class="bars proj-bars" id="proj-bars" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <div class="history" id="history" hidden>
+      <strong>Sobre tu lesión anterior.</strong> Como ya tuviste una lesión, vale la pena cuidar especialmente cómo progresás la carga. Con una buena planificación podés entrenar fuerte y seguir avanzando.
+    </div>
+
+    <div class="cta">
+      <p id="cta-text">¿Querés saber cómo corregir tus puntos débiles? Escribime <span class="kw">TEST</span> por Instagram y te digo por dónde empezar.</p>
+      <a class="btn" href="https://ig.me/m/FitConFernando" target="_blank" rel="noopener">Escribirme por Instagram</a>
+    </div>
+
+    <details>
+      <summary>En qué se basa este test</summary>
+      <ul>
+        <li>Lesión previa: Toohey et al., 2017, <i>British Journal of Sports Medicine</i> (metaanálisis).</li>
+        <li>Manejo de la carga: revisiones sistemáticas sobre la relación entre carga aguda y crónica (Maupin et al., 2020; Griffin et al.) y Jones et al., 2017, <i>Sports Medicine</i>.</li>
+        <li>Estrés: Ivarsson et al., 2017 (metaanálisis de factores psicosociales).</li>
+        <li>Sueño: revisiones sistemáticas en <i>Sports Medicine</i> y <i>British Journal of Sports Medicine</i>, 2021.</li>
+        <li>Capacidad aeróbica: metaanálisis en población militar y Schram et al., 2022.</li>
+        <li>Entrada en calor, estiramientos y fuerza: Herman et al., 2012; Lauersen et al., 2014 y 2018, <i>British Journal of Sports Medicine</i>.</li>
+        <li>Trabajo compensatorio: van Dyk et al., 2019; Kellis et al., 2023.</li>
+      </ul>
+      <p>No todos los factores tienen el mismo peso. Cada factor pesa según la calidad de la evidencia que lo respalda. Es un test <strong>ORIENTATIVO</strong>, no un diagnóstico. No sustituye una consulta profesional.</p>
+    </details>
+  </section>
+
+  <footer class="made">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="103.1 201.6 635.7 101.6" class="vf-logo" role="img" aria-label="VitalFit"><path class="g" fill-rule="evenodd" d="M 103.10 226.68 L 139.62 302.69 L 188.45 302.69 L 151.92 226.68 Z M 103.10 226.68"/><path class="y" fill-rule="evenodd" d="M 189.18 201.58 L 238.01 201.58 L 189.42 302.69 L 140.59 302.69 Z M 189.18 201.58"/><path class="y" fill-rule="evenodd" d="M 249.46 201.58 L 285.35 201.58 L 273.21 226.92 L 237.31 226.92 Z M 249.46 201.58"/><path class="y" fill-rule="evenodd" d="M 250.87 239.31 L 238.80 264.46 L 219.31 264.46 L 231.37 239.31 Z M 250.87 239.31"/><path class="y" fill-rule="evenodd" d="M 673.75 302.69 L 658.91 302.69 L 658.91 239.13 L 673.75 239.13 Z M 673.75 302.69"/><path class="y" fill-rule="evenodd" d="M 651.69 253.97 L 612.46 253.97 L 612.46 263.49 L 641.75 263.49 L 641.75 278.33 L 612.46 278.33 L 612.46 302.69 L 597.63 302.69 L 597.63 239.13 L 651.69 239.13 Z M 651.69 253.97"/><path class="g" fill-rule="evenodd" d="M 590.41 303.18 L 538.14 303.18 L 538.14 239.62 L 552.98 239.62 L 552.98 288.34 L 590.41 288.34 Z M 590.41 303.18"/><path class="g" fill-rule="evenodd" d="M 395.69 302.69 L 380.85 302.69 L 380.85 239.13 L 395.69 239.13 Z M 395.69 302.69"/><path class="g" fill-rule="evenodd" d="M 375.44 239.13 L 343.04 302.69 L 330.43 302.69 L 297.91 239.13 L 314.48 239.13 L 336.86 282.66 L 358.87 239.13 Z M 375.44 239.13"/><path class="g" fill-rule="evenodd" d="M 459.50 253.97 L 438.03 253.97 L 438.03 302.69 L 423.19 302.69 L 423.19 253.97 L 401.71 253.97 L 401.71 239.13 L 459.50 239.13 Z M 459.50 253.97"/><path class="g" fill-rule="evenodd" d="M 530.02 303.18 L 515.19 303.18 L 515.19 283.03 L 479.46 283.03 L 479.46 303.18 L 464.62 303.18 L 464.62 259.25 C 464.62 253.91 466.29 249.28 469.63 245.42 C 472.96 241.56 477.27 239.62 482.55 239.62 L 511.97 239.62 C 517.33 239.62 521.69 241.56 525.01 245.42 C 528.36 249.28 530.02 253.91 530.02 259.25 Z M 479.46 268.19 L 515.19 268.19 L 515.19 259.28 C 515.19 256.07 514.11 254.46 511.97 254.46 L 482.55 254.46 C 480.5 254.46 479.46 256.08 479.46 259.26 Z M 479.46 268.19"/><path class="y" fill-rule="evenodd" d="M 738.76 253.97 L 717.28 253.97 L 717.28 302.69 L 702.44 302.69 L 702.44 253.97 L 680.97 253.97 L 680.97 239.13 L 738.76 239.13 Z M 738.76 253.97"/></svg>
+    <span>Lic. Fernando Abdo: fundador del gimnasio VitalFit y entrenador online.</span>
+  </footer>
+</div>
+
+<script>
+const QUESTIONS = [
+  {f:'lesion', t:'¿Tuviste alguna lesión en el último año que te obligó a parar o cambiar tu entrenamiento?',
+   o:[['No',0],['Sí, pero ya la recuperé',8],['Sí, más de una',15]]},
+  {f:'molestias', t:'¿Hoy entrenás con alguna molestia o dolor?',
+   o:[['No',0],['A veces, en algún ejercicio puntual',4],['Sí, casi siempre en la misma zona',9],['Sí, pero entreno igual sin modificar nada',12]]},
+  {f:'carga', t:'Cuando subís el peso de un ejercicio, ¿cómo lo hacés?',
+   o:[['De a poco: un par de kilos o una repetición más',0],['Cuando me siento bien, subo bastante de golpe',6],['No llevo control, voy viendo en el día',12]]},
+  {f:'pausa', t:'Después de una pausa (vacaciones, enfermedad, mucho trabajo), ¿cómo volvés?',
+   o:[['Bajo las cargas y vuelvo de a poco',0],['La primera semana un poco más suave',5],['Retomo donde lo dejé',10]]},
+  {f:'recuperacion', t:'¿Cómo llegás a entrenar en general?',
+   o:[['Recuperado y con energía',0],['Algo cansado algunos días',5],['Con fatiga o dolor muscular casi siempre',10]]},
+  {f:'estres', t:'¿Cómo fue tu nivel de estrés en las últimas semanas?',
+   o:[['Bajo',0],['Moderado, lo manejo bien',3],['Alto, me cuesta concentrarme',6],['Muy alto, me afecta la atención y el descanso',9]]},
+  {f:'sueno', t:'¿Cuántas horas dormís por noche, en promedio?',
+   o:[['Entre 7 y 9',0],['Entre 6 y 7',2],['Menos de 6',4]]},
+  {f:'sueno', t:'¿Te levantás descansado?',
+   o:[['Casi siempre',0],['A veces',1.5],['Casi nunca',3]]},
+  {f:'aerobico', t:'¿Cómo te sentís subiendo 4 pisos por escalera?',
+   o:[['Tranquilo, sin agitarme',0],['Llego agitado pero bien',4.5],['Tengo que parar o llego sin aire',9]]},
+  {f:'tecnica', t:'¿Cómo sabés si tu técnica está bien?',
+   o:[['Me corrige un entrenador o me filmo y lo reviso',0],['Me guío por sensaciones o videos que veo en las redes',3],['No me fijo, supongo que lo hago bien',6]]},
+  {f:'calor', t:'¿Qué hacés antes de las series de trabajo?',
+   o:[['Series de aproximación (voy subiendo de a poco el peso hasta la primera serie)',0],['5 a 10 minutos de bici o estiramientos',2.5],['Arranco directo con la primera serie',5]]},
+  {f:'compensatorio', t:'¿Tu rutina incluye ejercicios para zonas que suelen dar problemas (hombros, espalda baja, rodillas)?',
+   o:[['Sí, planificados',0],['A veces',2.5],['No',5]]}
+];
+
+const WEAK = {
+  molestias:{t:'Entrenás con molestias', d:'Una molestia sin resolver puede terminar en lesión. No hace falta dejar de entrenar, sino ajustar los ejercicios y las cargas de esa zona.'},
+  carga:{t:'Subís el peso a saltos', d:'Los aumentos grandes de carga en poco tiempo son uno de los factores más asociados con lesiones. Progresar de a poco te permite seguir avanzando sin frenarte por una lesión.'},
+  pausa:{t:'Volvés donde lo dejaste', d:'Después de una pausa, tu cuerpo no tolera la misma carga que antes. Retomar igual es un salto de carga justo cuando estás más vulnerable.'},
+  recuperacion:{t:'Llegás cansado a entrenar', d:'La fatiga acumulada aumenta el riesgo. Es importante ajustar cómo distribuís el entrenamiento o adaptarlo a cuánto te podés recuperar hoy.'},
+  estres:{t:'Tu nivel de estrés', d:'El estrés alto afecta la atención y la concentración, y eso se asocia con más lesiones. Cambia cómo entrenás ese día, aunque no lo notes.'},
+  sueno:{t:'Tu descanso', d:'Dormir poco o mal afecta tu recuperación. Si no te recuperás bien de los entrenamientos, el riesgo de lesión puede aumentar.'},
+  aerobico:{t:'Tu base aeróbica', d:'Una capacidad aeróbica baja se asocia con mayor riesgo de lesión. No hace falta salir a correr para mejorarla.'},
+  tecnica:{t:'No revisás tu técnica', d:'Mirarla de vez en cuando te ayuda a hacer los ejercicios más eficientes. No es lo más importante, pero es algo que puede ayudar.'},
+  calor:{t:'Arrancás en frío', d:'Unas series de aproximación preparan el cuerpo para las cargas de trabajo. Lo ideal es empezar con 5 a 10 minutos de activación y movilidad, y después pasar a las series de aproximación.'},
+  compensatorio:{t:'No trabajás tus zonas más expuestas', d:'Fortalecer hombros, espalda baja y rodillas te ayuda a hacerlos más resilientes. Así pueden tolerar más carga con menos chances de que aparezcan molestias.'}
+};
+
+const PHRASE = {
+  molestias:'las molestias que tenés hoy',
+  carga:'cómo subís el peso',
+  pausa:'cómo volvés de las pausas',
+  recuperacion:'tu recuperación',
+  estres:'el manejo del estrés',
+  sueno:'tu descanso',
+  aerobico:'tu base aeróbica',
+  tecnica:'tu técnica',
+  calor:'tu entrada en calor',
+  compensatorio:'el trabajo de tus zonas más expuestas'
+};
+
+const LEVELS = [
+  {max:3, name:'Riesgo bajo', text:'Vas bien. Los factores de riesgo que más pesan los tenés controlados.'},
+  {max:6, name:'Riesgo medio', text:'Hay 2 o 3 cosas que si las ajustás bajan bastante tu riesgo.'},
+  {max:10, name:'Riesgo alto', text:'No es para asustarse. Con algunos ajustes podemos bajar bastante ese riesgo.'}
+];
+
+const $ = id => document.getElementById(id);
+const answers = new Array(QUESTIONS.length).fill(null);
+let step = 0;
+let locked = false;
+
+function show(id){
+  for (const s of document.querySelectorAll('.screen')) s.hidden = s.id !== id;
+  const el = $(id); el.classList.remove('enter'); void el.offsetWidth; el.classList.add('enter');
+  $('back').hidden = id !== 's-q';
+  window.scrollTo(0,0);
+}
+
+function renderQ(){
+  const q = QUESTIONS[step];
+  $('progress').innerHTML = QUESTIONS.map((_,i)=>`<i class="${i < step ? 'done' : ''}"></i>`).join('');
+  $('count').textContent = `Pregunta ${step+1} de ${QUESTIONS.length}`;
+  $('q-title').textContent = q.t;
+  const box = $('opts'); box.innerHTML = '';
+  q.o.forEach(([label], i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'opt' + (answers[step] === i ? ' sel' : '');
+    b.textContent = label;
+    b.addEventListener('click', () => pick(i, b));
+    box.appendChild(b);
+  });
+}
+
+function pick(i, btn){
+  if (locked) return;
+  locked = true;
+  answers[step] = i;
+  for (const b of $('opts').children) b.classList.remove('sel');
+  btn.classList.add('sel');
+  setTimeout(() => {
+    locked = false;
+    if (step < QUESTIONS.length - 1){ step++; renderQ(); show('s-q'); }
+    else { finish(); }
+  }, 220);
+}
+
+function pointsByFactor(){
+  const p = {};
+  QUESTIONS.forEach((q,i) => { p[q.f] = (p[q.f] || 0) + q.o[answers[i]][1]; });
+  return p;
+}
+const toScore = pts => Math.min(10, Math.max(1, Math.round(1 + 9 * pts / 100)));
+const levelOf = s => LEVELS.find(l => s <= l.max);
+
+function compute(){
+  const pf = pointsByFactor();
+  const total = Object.values(pf).reduce((a,b)=>a+b,0);
+  const weak = Object.keys(WEAK).filter(f => pf[f] > 0).sort((a,b) => pf[b] - pf[a]).slice(0,3);
+  const fixedTotal = total - weak.reduce((a,f)=>a+pf[f],0);
+  return {pf, total, score: toScore(total), fixed: toScore(fixedTotal), weak};
+}
+
+function renderResult(r){
+  const lv = levelOf(r.score);
+  $('score').innerHTML = `${r.score}<small>/10</small>`;
+  $('level').textContent = lv.name;
+  $('level-text').textContent = lv.text;
+  $('res-bars').innerHTML = Array.from({length:10},(_,i)=>`<i class="bar${i < r.score ? ' on' : ''}" style="animation-delay:${i*60}ms"></i>`).join('');
+  if (r.weak.length){
+    $('weak-wrap').hidden = false;
+    $('weak').innerHTML = r.weak.map(f => `<li><strong>${WEAK[f].t}</strong><p>${WEAK[f].d}</p></li>`).join('');
+    if (r.fixed < r.score){
+      $('proj').hidden = false;
+      const names = r.weak.map(f => `<strong>${PHRASE[f]}</strong>`);
+      const list = names.length > 1 ? names.slice(0,-1).join(', ') + ' y ' + names[names.length-1] : names[0];
+      $('proj-text').innerHTML = `Si corregís ${list}, tu riesgo podría bajar de <strong>${r.score}/10</strong> a <strong class="to">${r.fixed}/10</strong>.`;
+      $('proj-bars').innerHTML = Array.from({length:10},(_,i)=>`<i class="bar${i < r.fixed ? ' on' : (i < r.score ? ' cut' : '')}"></i>`).join('');
+    } else {
+      $('proj').hidden = true;
+    }
+  } else {
+    $('weak-wrap').hidden = true;
+  }
+  $('history').hidden = !(r.pf.lesion > 0);
+  $('cta-text').innerHTML = r.weak.length
+    ? '¿Querés saber cómo corregir tus puntos débiles? Escribime <span class="kw">TEST</span> por Instagram y te digo por dónde empezar.'
+    : 'Seguí así. Tenés bajo control todos los factores que evalúa el test. Si querés seguir progresando, escribime <span class="kw">TEST</span> por Instagram y lo charlamos.';
+}
+
+function submit(r){
+  const data = {
+    'form-name':'test-lesiones',
+    'bot-field':'',
+    puntaje:String(r.score),
+    nivel:levelOf(r.score).name,
+    puntos:String(r.total),
+    puntos_debiles:r.weak.map(f=>WEAK[f].t).join(' | '),
+    respuestas:QUESTIONS.map((q,i)=>`${i+1}. ${q.o[answers[i]][0]}`).join(' | ')
+  };
+  return fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(data).toString()})
+    .catch(()=>{});
+}
+
+$('start').addEventListener('click', () => { step = 0; renderQ(); show('s-q'); });
+$('back').addEventListener('click', () => {
+  if (step > 0){ step--; renderQ(); show('s-q'); } else { show('s-intro'); }
+});
+function finish(){
+  const missing = answers.findIndex(a => a === null);
+  if (missing !== -1){ step = missing; renderQ(); show('s-q'); return; }
+  const r = compute();
+  submit(r);
+  renderResult(r);
+  show('s-res');
+}
+</script>
+</body>
+</html>
