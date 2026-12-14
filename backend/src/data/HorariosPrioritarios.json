@@ -1,0 +1,384 @@
+{
+  "Lunes-8:00": [
+    "Sofía Caballero",
+    "Carina Pacheco",
+    "Adriana Longo",
+    "Mercedes Méndez",
+    "Ruddy Moncada",
+    "Marcel Barceló",
+    "Diandra de Aguiar",
+    "Daniela González Biavaschi"
+  ],
+  "Lunes-9:00": [
+    "Fernando Mangold",
+    "Emanuel Barrera",
+    "Lucio Vera",
+    "Lucía Frizzi"
+  ],
+  "Lunes-10:00": [
+    "Fabián Leoni",
+    "Jessica Paez",
+    "Marco Bonino",
+    "Antonella Sosa",
+    "Allison Leoni",
+    "María Emilia Diaz",
+    "Nicolás Viera",
+    "Germán Arén"
+  ],
+  "Lunes-16:30": [
+    "Andrea Dominzaín",
+    "Facundo Andrioli",
+    "Maximiliano Nogueira",
+    "Francisco González",
+    "Juan Pereyra",
+    "Claudia Reyes",
+    "Alejo Gestal",
+    "Pablo Pereyra"
+  ],
+  "Lunes-17:30": [
+    "Silvina Vilches",
+    "Romina Sosa",
+    "Nicolás Navascués",
+    "Andrés Saavedra",
+    "Joaquín Sanabria",
+    "Ana Bentancor ",
+    "Virginia Pérez",
+    "Florencia Ferreira "
+  ],
+  "Lunes-18:30": [
+    "Guillermo Suárez",
+    "Emanuel Berón",
+    "Marcelo Lozano",
+    "Karina Casavieja",
+    "Cristian Marrero",
+    "Emilse Chá",
+    "Marcos Zinnato ",
+    "Iván Ramírez"
+  ],
+  "Lunes-19:30": [
+    "Guillermo González",
+    "Ignacio Márquez",
+    "Nahuel Quiroga",
+    "Marelen Cabrera",
+    "Germán Giménez",
+    "Fabricio Fernández",
+    "Augusto Deganello",
+    "Victoria Goyret"
+  ],
+  "Lunes-20:30": [
+    "Franco Gargaglioni",
+    "Gonzalo Marmissolle",
+    "Valentín Pérez",
+    "Agustín Ibero",
+    "Lorena Fleitas",
+    "Lois Ferreira",
+    "Nicolás Viera",
+    "Carolina Antúnez"
+  ],
+  "Martes-7:00": [
+    "Hebenor Bermúdez",
+    "Bruno Dho",
+    "Laura Cabrera",
+    "Gonzalo Esposto"
+  ],
+  "Martes-8:00": [
+    "Sheila Crida",
+    "Paula Pouso",
+    "Claudia Rodríguez",
+    "Higinio Duarte",
+    "Alicia Martínez",
+    "Emanuel Sosa",
+    "Mariana Neves",
+    "Gastón Aboal"
+  ],
+  "Martes-9:00": [
+    "Vanessa Astapenco",
+    "Juan David",
+    "Paula Galíndez Borgia",
+    "Amparo Bengochea",
+    "Franco Alvarez",
+    "Matilde Leites"
+  ],
+  "Martes-10:00": [
+    "Marta Borelli",
+    "Marco Bonino",
+    "Ricardo Plá",
+    "Romina Dominzaín",
+    "Sandra Moreno"
+  ],
+  "Martes-16:30": [
+    "Natalia Rodríguez ",
+    "John Pirez",
+    "Óscar Gutiérrez",
+    "Diego Fuentes",
+    "Roque Jorge Fuentes Gonzalez",
+    "Julieta Sosa",
+    "Tomás Garula",
+    "Mario Nicolini"
+  ],
+  "Martes-17:30": [
+    "Lia Lloverás",
+    "Pablo Pinazzo",
+    "Dana Paola Silva",
+    "Virginia Pérez",
+    "Macarena Fernández"
+  ],
+  "Martes-18:30": [
+    "Andrés Kent",
+    "Juan Pereyra",
+    "Francisco Pieri",
+    "Andrea Carbonell",
+    "Helian Gómez",
+    "Mauricio Chirino",
+    "Lucia Olivera"
+  ],
+  "Martes-19:30": [
+    "Gonzalo Vallarino",
+    "Joselin Damián",
+    "Verónica Pinazzo",
+    "Victoria Goyret",
+    "Antonio Manzi",
+    "Cristian Marrero"
+  ],
+  "Martes-20:30": [
+    "Nicolás Zinoveev",
+    "Natalia Chiesa Silva",
+    "Gonzalo Paredes",
+    "Mauro Yiansens",
+    "Valeria Bernasconi "
+  ],
+  "Miércoles-8:00": [
+    "Sofía Caballero",
+    "Carina Pacheco",
+    "Adriana Longo",
+    "Mercedes Méndez",
+    "Ruddy Moncada",
+    "Marcel Barceló",
+    "Diandra de Aguiar"
+  ],
+  "Miércoles-9:00": [
+    "Fernando Mangold",
+    "Emanuel Barrera",
+    "Lucía Frizzi",
+    "Lucio Vera"
+  ],
+  "Miércoles-10:00": [
+    "Fabián Leoni",
+    "Jessica Paez",
+    "Máximo Saavedra",
+    "Antonella Sosa",
+    "María Emilia Diaz",
+    "Nicolás Viera",
+    "Germán Arén",
+    "Allison Leoni"
+  ],
+  "Miércoles-16:30": [
+    "Andrea Dominzaín",
+    "Facundo Andrioli",
+    "Maximiliano Nogueira",
+    "Francisco González",
+    "Alejo Gestal",
+    "Higinio Duarte"
+  ],
+  "Miércoles-17:30": [
+    "Silvina Vilches",
+    "Romina Sosa",
+    "Nicolás Navascués",
+    "Andrés Saavedra",
+    "Ana Bentancor ",
+    "Joaquín Sanabria",
+    "Florencia Ferreira "
+  ],
+  "Miércoles-18:30": [
+    "Guillermo Suárez",
+    "Emanuel Berón",
+    "Marcelo Lozano",
+    "Karina Casavieja",
+    "Emilse Chá",
+    "Marcos Zinnato ",
+    "Iván Ramírez"
+  ],
+  "Miércoles-19:30": [
+    "Guillermo González",
+    "Ignacio Márquez",
+    "Nahuel Quiroga",
+    "Marelen Cabrera",
+    "Germán Giménez",
+    "Augusto Deganello",
+    "Fabricio Fernández"
+  ],
+  "Miércoles-20:30": [
+    "Franco Gargaglioni",
+    "Gonzalo Marmissolle",
+    "Valentín Pérez",
+    "Agustín Ibero",
+    "Lorena Fleitas",
+    "Ismael González",
+    "Lois Ferreira",
+    "Nicolás Viera",
+    "Carolina Antúnez"
+  ],
+  "Jueves-7:00": [
+    "Hebenor Bermúdez",
+    "Bruno Dho",
+    "Laura Cabrera",
+    "Gonzalo Esposto"
+  ],
+  "Jueves-8:00": [
+    "Sheila Crida",
+    "Paula Pouso",
+    "Claudia Rodríguez",
+    "Alicia Martínez",
+    "Emanuel Sosa",
+    "Mariana Neves",
+    "Gastón Aboal"
+  ],
+  "Jueves-9:00": [
+    "Vanessa Astapenco",
+    "Matilde Leites",
+    "Juan David",
+    "Paula Galíndez Borgia",
+    "Amparo Bengochea",
+    "Franco Alvarez"
+  ],
+  "Jueves-10:00": [
+    "Marta Borelli",
+    "Ricardo Plá",
+    "Romina Dominzaín",
+    "Sandra Moreno"
+  ],
+  "Jueves-16:30": [
+    "Tomás Garula",
+    "John Pírez",
+    "Natalia Rodríguez ",
+    "Óscar Gutiérrez",
+    "Diego Fuentes",
+    "Julieta Sosa",
+    "Claudia Reyes",
+    "Mario Nicolini",
+    "Pablo Pereyra"
+  ],
+  "Jueves-17:30": [
+    "Lia Lloverás",
+    "Pablo Pinazzo",
+    "Dana Paola Silva",
+    "Virginia Pérez",
+    "Macarena Fernández"
+  ],
+  "Jueves-18:30": [
+    "Andrés Kent",
+    "Juan Pereyra",
+    "Andrea Carbonell",
+    "Helian Gómez",
+    "Mauricio Chirino",
+    "Marcos Zinnato ",
+    "Lucia Olivera"
+  ],
+  "Jueves-19:30": [
+    "Gonzalo Vallarino",
+    "Joselin Damián",
+    "Verónica Pinazzo",
+    "Victoria Goyret",
+    "Antonio Manzi",
+    "Cristian Marrero"
+  ],
+  "Jueves-20:30": [
+    "Nicolás Zinoveev",
+    "Natalia Chiesa Silva",
+    "Gonzalo Paredes",
+    "Higinio Duarte",
+    "Mauro Yiansens",
+    "Valeria Bernasconi "
+  ],
+  "Viernes-8:00": [
+    "Sofía Caballero",
+    "Carina Pacheco",
+    "Adriana Longo",
+    "Mercedes Méndez",
+    "Ruddy Moncada",
+    "Marcel Barceló",
+    "Diandra de Aguiar",
+    "Mariana Neves"
+  ],
+  "Viernes-9:00": [
+    "Fernando Mangold",
+    "Emanuel Barrera",
+    "Lucía Frizzi",
+    "Juan David",
+    "Lucio Vera"
+  ],
+  "Viernes-10:00": [
+    "Fabián Leoni",
+    "Jessica Paez",
+    "Máximo Saavedra",
+    "Antonella Sosa",
+    "María Emilia Diaz",
+    "Nicolás Viera",
+    "Germán Arén",
+    "Allison Leoni"
+  ],
+  "Viernes-16:30": [
+    "Andrea Dominzaín",
+    "Facundo Andrioli",
+    "Maximiliano Nogueira",
+    "Roque Jorge Fuentes Gonzalez",
+    "Francisco González",
+    "Francisco Pieri",
+    "Claudia Reyes",
+    "Alejo Gestal",
+    "Pablo Pereyra"
+  ],
+  "Viernes-17:30": [
+    "Silvina Vilches",
+    "Romina Sosa",
+    "Nicolás Navascués",
+    "Andrés Saavedra",
+    "Ana Bentancor ",
+    "Joaquín Sanabria"
+  ],
+  "Viernes-18:30": [
+    "Guillermo Suárez",
+    "Emanuel Berón",
+    "Marcelo Lozano",
+    "Karina Casavieja",
+    "Emilse Chá",
+    "Gonzalo Vallarino",
+    "Iván Ramírez"
+  ],
+  "Viernes-19:30": [
+    "Guillermo González",
+    "Ignacio Márquez",
+    "Nahuel Quiroga",
+    "Marelen Cabrera",
+    "Germán Giménez",
+    "Augusto Deganello",
+    "Fabricio Fernández"
+  ],
+  "Viernes-20:30": [
+    "Franco Gargaglioni",
+    "Gonzalo Marmissolle",
+    "Valentín Pérez",
+    "Agustín Ibero",
+    "Lorena Fleitas",
+    "Lois Ferreira"
+  ],
+  "Sábado-10:00": [
+    "Paula Pouso",
+    "Ricardo pla",
+    "Daniela González Biavaschi",
+    "Paula Galíndez Borgia",
+    "Pablo Pinazzo",
+    "Mauricio Chirino"
+  ],
+  "Sábado-11:00": [
+    "Pablo Pereyra",
+    "Victoria Goyret",
+    "Carina Pacheco",
+    "Juan Pereyra",
+    "John Pirez",
+    "Ismael González",
+    "Carolina Antúnez",
+    "Andrés Kent",
+    "Romina Dominzaín"
+  ]
+}
