@@ -6,6 +6,7 @@ import { AuthController } from "./Controllers/AuthController";
 import { UsuariosController } from "./Controllers/UsuariosController";
 import { HorariosController } from "./Controllers/HorariosController";
 import { ReservaController } from "./Controllers/ReservasController";
+import { PaginasController } from "./Controllers/PaginasController";
 import { Request, Response } from 'express';
 
 
@@ -51,5 +52,10 @@ router.put('/reservas', authorizeRoles('admin', 'user'), ReservaController.updat
 router.delete('/reservas', authorizeRoles('admin', 'user'), ReservaController.deleteReserva);
 router.get('/reservas/consulta/:cedula?', authorizeRoles('admin', 'user'), ReservaController.buscarHoraPorCedula);
 router.get('/reservas/reset', authorizeRoles('admin'), ReservaController.resetReservas);
+
+// Páginas publicadas desde el panel (solo admins)
+router.get('/paginas', authorizeRoles('admin'), PaginasController.listar);
+router.post('/paginas', authorizeRoles('admin'), PaginasController.publicar);
+router.delete('/paginas/:nombre', authorizeRoles('admin'), PaginasController.borrar);
 
 export default router;

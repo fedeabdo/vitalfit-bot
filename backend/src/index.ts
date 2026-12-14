@@ -26,7 +26,7 @@ const corsOptions = {
 app.use(cors(corsOptions));
 
 // Middleware
-app.use(express.json());
+app.use(express.json({ limit: '3mb' })); // páginas HTML del panel
 
 // Routes
 app.use("/api", routes);

@@ -10,6 +10,7 @@ import Home from './pages/Home';
 import MyReservas from './pages/MyReservas';
 import Horarios from './pages/Horarios';
 import Usuarios from './pages/Usuarios';
+import Paginas from './pages/Paginas';
 import {Login} from './pages/Login';
 import Unauthorized from './pages/Unauthorized';
 
@@ -67,6 +68,14 @@ const router = createBrowserRouter([
         element: (
           <ProtectedRoute allowedRoles={['admin']}>
             <Usuarios />
+          </ProtectedRoute>
+        ),
+      },
+      {
+        path: "paginas",
+        element: (
+          <ProtectedRoute allowedRoles={['admin']}>
+            <Paginas />
           </ProtectedRoute>
         ),
       },

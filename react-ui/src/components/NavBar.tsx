@@ -34,6 +34,13 @@ const NavBar: React.FC = () => {
           >
             Usuarios
           </button>
+
+          <button
+            className={location.pathname === '/paginas' ? styles.active : ''}
+            onClick={() => navigate('/paginas')}
+          >
+            Páginas
+          </button>
         </>
       )}
 
