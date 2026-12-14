@@ -1,0 +1,65 @@
+# Producción: /home/vitalfit-bot en el servidor.
+# Los secretos van en un archivo .env al lado de este (no se versiona; ver .env.example).
+#   docker compose up -d --build
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    restart: always
+    working_dir: /usr/src/app
+    ports:
+      - "5100:5100"
+      - "465:465"
+    environment:
+      TZ: "America/Montevideo"
+      PORT: "5100"
+      NODE_ENV: "development"
+      NODE_OPTIONS: "--max-old-space-size=2048"
+      JWT_SECRET: "${JWT_SECRET:?falta JWT_SECRET en .env}"
+      EMAIL_USER: "${EMAIL_USER}"
+      EMAIL_PASS: "${EMAIL_PASS}"
+      EMAIL_RECIPIENT: "${EMAIL_RECIPIENT}"
+      PAGES_DIR: "/usr/src/app/paginas"
+    networks:
+      - vitalnet
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:5100/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    volumes:
+      - backend-node-modules:/usr/src/app/node_modules
+      - ./backend/data:/usr/src/app/data
+      # páginas publicadas desde el panel de admin
+      - ./paginas:/usr/src/app/paginas
+      - ./backend/src/utils/google-sheets.json:/usr/src/app/src/utils/google-sheets.json:ro
+
+  react-ui:
+    build:
+      context: ./react-ui
+      dockerfile: Dockerfile
+    restart: always
+    image: vitalfit-web:latest
+    working_dir: /usr/src/app
+    ports:
+      - "8080:80"
+    volumes:
+      - ./react-ui:/usr/src/app
+      # nginx sirve vitalfit.uy/<nombre> desde acá
+      - ./paginas:/usr/share/nginx/paginas:ro
+      - react-ui-node-modules:/usr/src/app/node_modules
+    environment:
+      TZ: "America/Montevideo"
+      CHOKIDAR_USEPOLLING: "true"
+    networks:
+      - vitalnet
+
+networks:
+  vitalnet:
+    driver: bridge
+
+volumes:
+  backend-node-modules:
+  react-ui-node-modules:

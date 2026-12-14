@@ -4,11 +4,14 @@ node_modules
 .png
 *_sessions
 backend/.vscode/
-.dockerignore
-docker-compose.yaml
-DockerFile
 key
 key.pub
 backend/src/utils/google-sheets.json
 backend/dist/
 react-ui/dist/
+
+# servidor: datos y archivos que no son código
+paginas/
+qr.png
+docker-compose.yaml.bak-*
+!.env.example
